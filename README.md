@@ -2,5 +2,5 @@
 
 # 🌐 Language / Γλώσσα
 
-[🇬🇷 Ελληνικό Προφίλ](https://github.com/messinisk/profile-el)  
-[🇬🇧 English Profile](https://github.com/messinisk/profile-en)
+[🇬🇷 Ελληνικό Προφίλ](https://messinisk.github.io/messinisk/)  
+[🇬🇧 English Profile](https://messinisk.github.io/messinisk/en)
