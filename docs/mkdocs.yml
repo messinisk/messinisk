@@ -1,0 +1,31 @@
+site_name: Κώστας Μεσσήνης (messinisk)
+site_url: https://github.io
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.instant
+# markdown_extensions:
+#   - attr_list
+#   - md_in_html
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - locale: el
+          default: true
+          name: Ελληνικά
+          build: true
+        - locale: en
+          name: English
+          build: true
+          nav_translations:
+            Αρχική: Home
+            # Έργα: Projects
+
+nav:
+  - Αρχική: index.en.md
+  # - Έργα: projects.md
