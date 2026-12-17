@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://messinisk.github.io/messinisk/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://messinisk.github.io/messinisk/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://messinisk.github.io/messinisk/el/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://messinisk.github.io/messinisk/fr/"/>
+    </url>
+    <url>
+        <loc>https://messinisk.github.io/messinisk/el/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="el" href="https://messinisk.github.io/messinisk/el/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://messinisk.github.io/messinisk/"/>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://messinisk.github.io/messinisk/fr/"/>
+    </url>
+    <url>
+        <loc>https://messinisk.github.io/messinisk/fr/</loc>
+        <lastmod>2026-12-17</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="fr" href="https://messinisk.github.io/messinisk/fr/"/>
+        <xhtml:link rel="alternate" hreflang="el" href="https://messinisk.github.io/messinisk/el/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://messinisk.github.io/messinisk/"/>
+    </url>
+</urlset>
