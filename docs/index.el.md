@@ -1,3 +1,12 @@
+---
+title: Social Economy | Study
+description: Economic and social analysis for the Social Economy.
+keywords: Κοινωνική Οικονομία, Κωνσταντίνος Μεσσήνης, Οικονομική Ανάλυση
+robots: index, follow
+---
+
+
+
 # profile-el
 # 👋 Καλώς ήρθατε στο προφίλ μου
 

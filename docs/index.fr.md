@@ -1,3 +1,12 @@
+
+---
+title: Konstantinos Messinis | Analyse de Données & Gestion d'Entreprise
+description: Portfolio de Konstantinos Messinis présentant des projets d'analyse de données (Python, R), des modèles UML et des études socio-économiques.
+keywords: Économie sociale, Konstantinos Messinis, Analyse économique
+robots: index, follow
+---
+
+
 # profile-el 
 # 👋 Bienvenue sur mon profil
 
