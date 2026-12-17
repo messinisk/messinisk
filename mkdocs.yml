@@ -3,6 +3,7 @@ site_url: https://messinisk.github.io/messinisk/
 
 theme:
   name: material
+  custom_dir: overrides
   features:
     - navigation.tabs
     - navigation.instant
