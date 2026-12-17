@@ -15,17 +15,24 @@ plugins:
   - i18n:
       docs_structure: suffix
       languages:
-        - locale: el
-          default: true
-          name: Ελληνικά
-          build: true
+        
         - locale: en
+          default: true
           name: English
           build: true
+          
+        - locale: el
+          name: Ελληνικά
+          build: true
           nav_translations:
-            Αρχική: Home
+            Home : Αρχική 
             # Έργα: Projects
-
+        - locale: fr
+          name: Français
+          build: true
+          nav_translations:
+            Home : Accueil 
+            # Έργα: Projects
 nav:
-  - Αρχική: index.en.md
+  - Home: index.en.md
   # - Έργα: projects.md
